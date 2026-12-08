@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-07T06:49:56+00:00",
+  "snapshotAt": "2026-12-08T01:29:22+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,298 +196,27 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 4737
+      "_ms": 4278
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "source": "GDELT 2.0 DOC API",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
       "timespan": "90d",
-      "queries": [
-        {
-          "key": "venezuela",
-          "label": "Cobertura general",
-          "query": "venezuela",
-          "series": [
-            {
-              "date": "2026-09-09",
-              "value": 997
-            },
-            {
-              "date": "2026-09-10",
-              "value": 968
-            },
-            {
-              "date": "2026-09-11",
-              "value": 917
-            },
-            {
-              "date": "2026-09-12",
-              "value": 538
-            },
-            {
-              "date": "2026-09-13",
-              "value": 147
-            },
-            {
-              "date": "2026-09-20",
-              "value": 708
-            },
-            {
-              "date": "2026-09-21",
-              "value": 975
-            },
-            {
-              "date": "2026-09-22",
-              "value": 1264
-            },
-            {
-              "date": "2026-09-23",
-              "value": 1606
-            },
-            {
-              "date": "2026-09-24",
-              "value": 1515
-            },
-            {
-              "date": "2026-09-25",
-              "value": 357
-            },
-            {
-              "date": "2026-09-27",
-              "value": 436
-            },
-            {
-              "date": "2026-09-28",
-              "value": 695
-            },
-            {
-              "date": "2026-09-29",
-              "value": 586
-            },
-            {
-              "date": "2026-09-30",
-              "value": 600
-            },
-            {
-              "date": "2026-10-01",
-              "value": 1057
-            },
-            {
-              "date": "2026-10-02",
-              "value": 337
-            },
-            {
-              "date": "2026-10-06",
-              "value": 9
-            },
-            {
-              "date": "2026-10-08",
-              "value": 4
-            },
-            {
-              "date": "2026-10-10",
-              "value": 16
-            },
-            {
-              "date": "2026-10-15",
-              "value": 750
-            },
-            {
-              "date": "2026-10-16",
-              "value": 883
-            },
-            {
-              "date": "2026-10-17",
-              "value": 491
-            },
-            {
-              "date": "2026-10-18",
-              "value": 469
-            },
-            {
-              "date": "2026-10-19",
-              "value": 756
-            },
-            {
-              "date": "2026-10-20",
-              "value": 694
-            },
-            {
-              "date": "2026-10-21",
-              "value": 842
-            },
-            {
-              "date": "2026-10-22",
-              "value": 717
-            },
-            {
-              "date": "2026-10-23",
-              "value": 365
-            },
-            {
-              "date": "2026-10-24",
-              "value": 468
-            },
-            {
-              "date": "2026-10-25",
-              "value": 189
-            },
-            {
-              "date": "2026-10-26",
-              "value": 25
-            },
-            {
-              "date": "2026-10-27",
-              "value": 15
-            },
-            {
-              "date": "2026-11-03",
-              "value": 41
-            },
-            {
-              "date": "2026-11-04",
-              "value": 14
-            },
-            {
-              "date": "2026-11-05",
-              "value": 67
-            },
-            {
-              "date": "2026-11-06",
-              "value": 339
-            },
-            {
-              "date": "2026-11-07",
-              "value": 235
-            },
-            {
-              "date": "2026-11-08",
-              "value": 178
-            },
-            {
-              "date": "2026-11-09",
-              "value": 77
-            },
-            {
-              "date": "2026-11-10",
-              "value": 367
-            },
-            {
-              "date": "2026-11-11",
-              "value": 363
-            },
-            {
-              "date": "2026-11-12",
-              "value": 142
-            },
-            {
-              "date": "2026-11-13",
-              "value": 35
-            },
-            {
-              "date": "2026-11-14",
-              "value": 28
-            },
-            {
-              "date": "2026-11-15",
-              "value": 6
-            },
-            {
-              "date": "2026-11-16",
-              "value": 3
-            },
-            {
-              "date": "2026-11-18",
-              "value": 18
-            },
-            {
-              "date": "2026-11-19",
-              "value": 53
-            },
-            {
-              "date": "2026-11-20",
-              "value": 181
-            },
-            {
-              "date": "2026-11-21",
-              "value": 98
-            },
-            {
-              "date": "2026-11-22",
-              "value": 89
-            },
-            {
-              "date": "2026-11-23",
-              "value": 41
-            },
-            {
-              "date": "2026-11-24",
-              "value": 406
-            },
-            {
-              "date": "2026-11-25",
-              "value": 390
-            },
-            {
-              "date": "2026-11-26",
-              "value": 339
-            },
-            {
-              "date": "2026-11-27",
-              "value": 276
-            },
-            {
-              "date": "2026-11-28",
-              "value": 420
-            },
-            {
-              "date": "2026-11-29",
-              "value": 239
-            },
-            {
-              "date": "2026-11-30",
-              "value": 353
-            },
-            {
-              "date": "2026-12-01",
-              "value": 96
-            },
-            {
-              "date": "2026-12-02",
-              "value": 176
-            },
-            {
-              "date": "2026-12-03",
-              "value": 113
-            },
-            {
-              "date": "2026-12-04",
-              "value": 183
-            },
-            {
-              "date": "2026-12-05",
-              "value": 24
-            },
-            {
-              "date": "2026-12-06",
-              "value": 33
-            }
-          ]
-        }
-      ],
+      "queries": [],
       "errors": [
+        "venezuela: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela&mode=timelinevolraw&format=json&timespan=90d",
         "maduro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+maduro&mode=timelinevolraw&format=json&timespan=90d",
         "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d",
         "sanctions: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28sanction+OR+sanci%C3%B3n+OR+ofac+OR+chevron%29&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 59612
+      "_ms": 40325
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-07T06:51:02+00:00",
+      "fetchedAt": "2026-12-08T01:30:10+00:00",
       "asOf": null,
       "total": 319,
       "categories": {
@@ -497,17 +226,17 @@
         "Militares": 140,
         "Adolescentes": 0
       },
-      "_ms": 1320
+      "_ms": 3111
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-07T06:51:03.057Z",
+      "fetchedAt": "2026-12-08T01:30:10.412Z",
       "sources": {
         "polymarket": {
           "ok": true,
-          "count": 1
+          "count": 0
         },
         "manifold": {
           "ok": true,
@@ -515,19 +244,6 @@
         }
       },
       "markets": [
-        {
-          "id": "pm-1097263",
-          "title": "Nicolás Maduro released from custody by December 31, 2026?",
-          "source": "Polymarket",
-          "prob": 1.25,
-          "liquidityUsd": 65641.45738,
-          "volumeUsd": 353298.30877199996,
-          "traders": 8234.724013,
-          "url": "https://polymarket.com/event/nicols-maduro-released-from-custody-by-december-31-2026",
-          "slug": "nicols-maduro-released-from-custody-by-december-31-2026",
-          "category": null,
-          "resolutionDate": "2027-01-01T04:59:00Z"
-        },
         {
           "id": "mf-eRy26fcDdHYMEl7k8rKe",
           "title": "Will there be a civil war in Venezuela before 2050?",
@@ -545,10 +261,10 @@
           "id": "mf-l52E9LtA06",
           "title": "Will Trump or his family benefit financially from US control of Venezuela by end of year?",
           "source": "Manifold",
-          "prob": 60.87862208981705,
+          "prob": 55.99046357291997,
           "liquidityUsd": 1000,
-          "volumeUsd": 3988.703687108634,
-          "traders": 37,
+          "volumeUsd": 4073.703687108634,
+          "traders": 38,
           "url": "https://manifold.markets/robert/will-trump-or-his-family-benefit-fi",
           "slug": "will-trump-or-his-family-benefit-fi",
           "category": null,
@@ -584,9 +300,9 @@
           "id": "mf-SnRqRU56N8",
           "title": "Presidential Election in Venezuela by EOY 2026?",
           "source": "Manifold",
-          "prob": 3.5487308624132123,
+          "prob": 3.4738409057599693,
           "liquidityUsd": 1000,
-          "volumeUsd": 9599.171281251565,
+          "volumeUsd": 9657.171281251565,
           "traders": 43,
           "url": "https://manifold.markets/SqrtMinusOne/presidential-election-in-venezuela",
           "slug": "presidential-election-in-venezuela",
@@ -597,9 +313,9 @@
           "id": "mf-ttdOSsIt0g",
           "title": "Will Venezuela enter a new hot war with anyone by the end of 2026?",
           "source": "Manifold",
-          "prob": 3.5151903208228834,
+          "prob": 3.528168314106064,
           "liquidityUsd": 1000,
-          "volumeUsd": 21112.66257906433,
+          "volumeUsd": 21122.66257906433,
           "traders": 72,
           "url": "https://manifold.markets/Panfilo/will-venezuela-enter-a-new-hot-war",
           "slug": "will-venezuela-enter-a-new-hot-war",
@@ -610,9 +326,9 @@
           "id": "mf-OAuqZIEIEz",
           "title": "Free & Fair Presidential Election in Venezuela by EOY 2026?",
           "source": "Manifold",
-          "prob": 4.944314072586429,
+          "prob": 4.884821429275233,
           "liquidityUsd": 1000,
-          "volumeUsd": 4936.572143900117,
+          "volumeUsd": 4964.572143900117,
           "traders": 23,
           "url": "https://manifold.markets/B/free-fair-presidential-election-in",
           "slug": "free-fair-presidential-election-in",
@@ -701,9 +417,9 @@
           "id": "mf-A9Qtcgpsyl",
           "title": "Will Maduro die in U.S. custody?",
           "source": "Manifold",
-          "prob": 50.76451600069787,
+          "prob": 57.036991663429006,
           "liquidityUsd": 200,
-          "volumeUsd": 10478.944952852988,
+          "volumeUsd": 10501.989145793335,
           "traders": 76,
           "url": "https://manifold.markets/realTomBayes/will-maduro-die-in-us-custody",
           "slug": "will-maduro-die-in-us-custody",
@@ -714,9 +430,9 @@
           "id": "mf-NdhUhU8OPO",
           "title": "Maduro out of custody by EOY 2026?",
           "source": "Manifold",
-          "prob": 4.5065840424855415,
+          "prob": 4.076089015806934,
           "liquidityUsd": 140,
-          "volumeUsd": 998.5119417385952,
+          "volumeUsd": 1043.5119417385952,
           "traders": 23,
           "url": "https://manifold.markets/Jack1/maduro-out-of-custody-by-eoy-2026",
           "slug": "maduro-out-of-custody-by-eoy-2026",
@@ -805,10 +521,10 @@
           "id": "mf-8Q5APAlhl6",
           "title": "Will Maduro have a trial in USA during 2026?",
           "source": "Manifold",
-          "prob": 2.184112140427971,
+          "prob": 1.9228480500437188,
           "liquidityUsd": 100,
-          "volumeUsd": 2540.462487218613,
-          "traders": 23,
+          "volumeUsd": 2585.462487218613,
+          "traders": 24,
           "url": "https://manifold.markets/SebastiánOrtega/will-maduro-have-a-trial-in-usa-dur",
           "slug": "will-maduro-have-a-trial-in-usa-dur",
           "category": null,
@@ -831,10 +547,10 @@
           "id": "mf-OluRnIILtd",
           "title": "Will former Venezuelan president Nicolaus Maduro come back to power in 2026",
           "source": "Manifold",
-          "prob": 9.491989023121384,
+          "prob": 38.14514989900386,
           "liquidityUsd": 100,
-          "volumeUsd": 619.4933428657214,
-          "traders": 16,
+          "volumeUsd": 743.1268627376114,
+          "traders": 20,
           "url": "https://manifold.markets/100Anonymous/will-former-venezuelan-president-ni",
           "slug": "will-former-venezuelan-president-ni",
           "category": null,
@@ -870,10 +586,10 @@
           "id": "mf-qECy0N56RZ",
           "title": "End of 2026, will Tumbles think it was good Trump unilaterally removed Maduro?",
           "source": "Manifold",
-          "prob": 2.54477252263296,
+          "prob": 19.999999999999996,
           "liquidityUsd": 100,
-          "volumeUsd": 1277.5004195555198,
-          "traders": 30,
+          "volumeUsd": 1294.978044745981,
+          "traders": 31,
           "url": "https://manifold.markets/Tumbles/at-the-end-of-2026-will-tumbles-thi",
           "slug": "at-the-end-of-2026-will-tumbles-thi",
           "category": null,
@@ -893,7 +609,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 627
+      "_ms": 389
     }
   }
 }
