@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-15T09:40:02+00:00",
+  "snapshotAt": "2026-12-16T05:39:59+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,7 +196,7 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 3665
+      "_ms": 4155
     },
     "gdelt": {
       "ok": false,
@@ -210,13 +210,13 @@
         "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d",
         "sanctions: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28sanction+OR+sanci%C3%B3n+OR+ofac+OR+chevron%29&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 55610
+      "_ms": 53698
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-15T09:41:02+00:00",
+      "fetchedAt": "2026-12-16T05:40:57+00:00",
       "asOf": "2026-12-14",
       "total": 319,
       "categories": {
@@ -226,13 +226,13 @@
         "Militares": 140,
         "Adolescentes": 0
       },
-      "_ms": 386
+      "_ms": 398
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-15T09:41:02.806Z",
+      "fetchedAt": "2026-12-16T05:40:58.384Z",
       "sources": {
         "polymarket": {
           "ok": true,
@@ -249,9 +249,9 @@
           "title": "Will the U.S. invade Venezuela by December 31, 2026?",
           "source": "Polymarket",
           "prob": 0.35000000000000003,
-          "liquidityUsd": 64010.450902036,
-          "volumeUsd": 313114.470974,
-          "traders": 1574.895988,
+          "liquidityUsd": 63924.561836988,
+          "volumeUsd": 313119.47599,
+          "traders": 1486.001004,
           "url": "https://polymarket.com/event/will-the-us-invade-venezuela-by-december-31-2026",
           "slug": "will-the-us-invade-venezuela-by-december-31-2026",
           "category": null,
@@ -560,10 +560,10 @@
           "id": "mf-OluRnIILtd",
           "title": "Will former Venezuelan president Nicolaus Maduro come back to power in 2026",
           "source": "Manifold",
-          "prob": 49.36974292331923,
+          "prob": 10.606558505677953,
           "liquidityUsd": 100,
-          "volumeUsd": 777.3931364428727,
-          "traders": 21,
+          "volumeUsd": 1033.3631364428727,
+          "traders": 22,
           "url": "https://manifold.markets/100Anonymous/will-former-venezuelan-president-ni",
           "slug": "will-former-venezuelan-president-ni",
           "category": null,
@@ -622,7 +622,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 356
+      "_ms": 699
     }
   }
 }
