@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-19T11:37:25+00:00",
+  "snapshotAt": "2026-12-19T16:39:24+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,7 +196,7 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 3857
+      "_ms": 3398
     },
     "gdelt": {
       "ok": true,
@@ -205,53 +205,344 @@
       "timespan": "90d",
       "queries": [
         {
-          "key": "protests",
-          "label": "Protestas",
-          "query": "venezuela (protest OR protesta OR manifestación)",
+          "key": "venezuela",
+          "label": "Cobertura general",
+          "query": "venezuela",
           "series": [
             {
               "date": "2026-09-21",
-              "value": 87
+              "value": 975
             },
             {
               "date": "2026-09-22",
-              "value": 47
+              "value": 1264
             },
             {
               "date": "2026-09-23",
-              "value": 84
+              "value": 1606
             },
             {
               "date": "2026-09-24",
-              "value": 46
+              "value": 1515
             },
             {
               "date": "2026-09-25",
-              "value": 16
+              "value": 357
             },
             {
               "date": "2026-09-27",
-              "value": 25
+              "value": 436
             },
             {
               "date": "2026-09-28",
-              "value": 35
+              "value": 695
             },
             {
               "date": "2026-09-29",
-              "value": 18
+              "value": 586
             },
             {
               "date": "2026-09-30",
-              "value": 14
+              "value": 600
             },
             {
               "date": "2026-10-01",
-              "value": 22
+              "value": 1057
             },
             {
               "date": "2026-10-02",
-              "value": 12
+              "value": 337
+            },
+            {
+              "date": "2026-10-06",
+              "value": 9
+            },
+            {
+              "date": "2026-10-08",
+              "value": 4
+            },
+            {
+              "date": "2026-10-10",
+              "value": 16
+            },
+            {
+              "date": "2026-10-15",
+              "value": 750
+            },
+            {
+              "date": "2026-10-16",
+              "value": 883
+            },
+            {
+              "date": "2026-10-17",
+              "value": 491
+            },
+            {
+              "date": "2026-10-18",
+              "value": 469
+            },
+            {
+              "date": "2026-10-19",
+              "value": 756
+            },
+            {
+              "date": "2026-10-20",
+              "value": 694
+            },
+            {
+              "date": "2026-10-21",
+              "value": 842
+            },
+            {
+              "date": "2026-10-22",
+              "value": 717
+            },
+            {
+              "date": "2026-10-23",
+              "value": 365
+            },
+            {
+              "date": "2026-10-24",
+              "value": 468
+            },
+            {
+              "date": "2026-10-25",
+              "value": 189
+            },
+            {
+              "date": "2026-10-26",
+              "value": 25
+            },
+            {
+              "date": "2026-10-27",
+              "value": 15
+            },
+            {
+              "date": "2026-11-03",
+              "value": 41
+            },
+            {
+              "date": "2026-11-04",
+              "value": 14
+            },
+            {
+              "date": "2026-11-05",
+              "value": 67
+            },
+            {
+              "date": "2026-11-06",
+              "value": 339
+            },
+            {
+              "date": "2026-11-07",
+              "value": 235
+            },
+            {
+              "date": "2026-11-08",
+              "value": 178
+            },
+            {
+              "date": "2026-11-09",
+              "value": 77
+            },
+            {
+              "date": "2026-11-10",
+              "value": 367
+            },
+            {
+              "date": "2026-11-11",
+              "value": 363
+            },
+            {
+              "date": "2026-11-12",
+              "value": 142
+            },
+            {
+              "date": "2026-11-13",
+              "value": 35
+            },
+            {
+              "date": "2026-11-14",
+              "value": 28
+            },
+            {
+              "date": "2026-11-15",
+              "value": 6
+            },
+            {
+              "date": "2026-11-16",
+              "value": 3
+            },
+            {
+              "date": "2026-11-18",
+              "value": 18
+            },
+            {
+              "date": "2026-11-19",
+              "value": 53
+            },
+            {
+              "date": "2026-11-20",
+              "value": 181
+            },
+            {
+              "date": "2026-11-21",
+              "value": 98
+            },
+            {
+              "date": "2026-11-22",
+              "value": 89
+            },
+            {
+              "date": "2026-11-23",
+              "value": 41
+            },
+            {
+              "date": "2026-11-24",
+              "value": 406
+            },
+            {
+              "date": "2026-11-25",
+              "value": 390
+            },
+            {
+              "date": "2026-11-26",
+              "value": 339
+            },
+            {
+              "date": "2026-11-27",
+              "value": 276
+            },
+            {
+              "date": "2026-11-28",
+              "value": 420
+            },
+            {
+              "date": "2026-11-29",
+              "value": 239
+            },
+            {
+              "date": "2026-11-30",
+              "value": 353
+            },
+            {
+              "date": "2026-12-01",
+              "value": 96
+            },
+            {
+              "date": "2026-12-02",
+              "value": 176
+            },
+            {
+              "date": "2026-12-03",
+              "value": 113
+            },
+            {
+              "date": "2026-12-04",
+              "value": 183
+            },
+            {
+              "date": "2026-12-05",
+              "value": 24
+            },
+            {
+              "date": "2026-12-06",
+              "value": 33
+            },
+            {
+              "date": "2026-12-07",
+              "value": 7
+            },
+            {
+              "date": "2026-12-08",
+              "value": 42
+            },
+            {
+              "date": "2026-12-09",
+              "value": 39
+            },
+            {
+              "date": "2026-12-10",
+              "value": 15
+            },
+            {
+              "date": "2026-12-12",
+              "value": 15
+            },
+            {
+              "date": "2026-12-13",
+              "value": 17
+            },
+            {
+              "date": "2026-12-14",
+              "value": 23
+            },
+            {
+              "date": "2026-12-15",
+              "value": 41
+            },
+            {
+              "date": "2026-12-16",
+              "value": 56
+            },
+            {
+              "date": "2026-12-17",
+              "value": 10
+            },
+            {
+              "date": "2026-12-19",
+              "value": 45
+            }
+          ]
+        },
+        {
+          "key": "sanctions",
+          "label": "Sanciones / OFAC",
+          "query": "venezuela (sanction OR sanción OR ofac OR chevron)",
+          "series": [
+            {
+              "date": "2026-09-21",
+              "value": 8
+            },
+            {
+              "date": "2026-09-22",
+              "value": 19
+            },
+            {
+              "date": "2026-09-23",
+              "value": 18
+            },
+            {
+              "date": "2026-09-24",
+              "value": 10
+            },
+            {
+              "date": "2026-09-25",
+              "value": 3
+            },
+            {
+              "date": "2026-09-27",
+              "value": 11
+            },
+            {
+              "date": "2026-09-28",
+              "value": 15
+            },
+            {
+              "date": "2026-09-29",
+              "value": 25
+            },
+            {
+              "date": "2026-09-30",
+              "value": 16
+            },
+            {
+              "date": "2026-10-01",
+              "value": 32
+            },
+            {
+              "date": "2026-10-02",
+              "value": 6
             },
             {
               "date": "2026-10-06",
@@ -263,55 +554,55 @@
             },
             {
               "date": "2026-10-10",
-              "value": 0
+              "value": 1
             },
             {
               "date": "2026-10-15",
-              "value": 16
-            },
-            {
-              "date": "2026-10-16",
-              "value": 20
-            },
-            {
-              "date": "2026-10-17",
               "value": 15
             },
             {
-              "date": "2026-10-18",
-              "value": 3
-            },
-            {
-              "date": "2026-10-19",
-              "value": 20
-            },
-            {
-              "date": "2026-10-20",
-              "value": 23
-            },
-            {
-              "date": "2026-10-21",
+              "date": "2026-10-16",
               "value": 17
             },
             {
+              "date": "2026-10-17",
+              "value": 4
+            },
+            {
+              "date": "2026-10-18",
+              "value": 4
+            },
+            {
+              "date": "2026-10-19",
+              "value": 16
+            },
+            {
+              "date": "2026-10-20",
+              "value": 12
+            },
+            {
+              "date": "2026-10-21",
+              "value": 10
+            },
+            {
               "date": "2026-10-22",
-              "value": 26
+              "value": 2
             },
             {
               "date": "2026-10-23",
-              "value": 31
+              "value": 3
             },
             {
               "date": "2026-10-24",
-              "value": 5
+              "value": 10
             },
             {
               "date": "2026-10-25",
-              "value": 38
+              "value": 6
             },
             {
               "date": "2026-10-26",
-              "value": 1
+              "value": 0
             },
             {
               "date": "2026-10-27",
@@ -319,7 +610,7 @@
             },
             {
               "date": "2026-11-03",
-              "value": 0
+              "value": 1
             },
             {
               "date": "2026-11-04",
@@ -327,35 +618,35 @@
             },
             {
               "date": "2026-11-05",
-              "value": 2
-            },
-            {
-              "date": "2026-11-06",
-              "value": 7
-            },
-            {
-              "date": "2026-11-07",
-              "value": 5
-            },
-            {
-              "date": "2026-11-08",
               "value": 3
             },
             {
-              "date": "2026-11-09",
-              "value": 4
+              "date": "2026-11-06",
+              "value": 3
             },
             {
-              "date": "2026-11-10",
+              "date": "2026-11-07",
               "value": 1
             },
             {
+              "date": "2026-11-08",
+              "value": 7
+            },
+            {
+              "date": "2026-11-09",
+              "value": 1
+            },
+            {
+              "date": "2026-11-10",
+              "value": 5
+            },
+            {
               "date": "2026-11-11",
-              "value": 6
+              "value": 4
             },
             {
               "date": "2026-11-12",
-              "value": 5
+              "value": 3
             },
             {
               "date": "2026-11-13",
@@ -363,7 +654,7 @@
             },
             {
               "date": "2026-11-14",
-              "value": 1
+              "value": 0
             },
             {
               "date": "2026-11-15",
@@ -375,23 +666,23 @@
             },
             {
               "date": "2026-11-18",
-              "value": 0
+              "value": 3
             },
             {
               "date": "2026-11-19",
-              "value": 1
+              "value": 0
             },
             {
               "date": "2026-11-20",
-              "value": 1
+              "value": 2
             },
             {
               "date": "2026-11-21",
-              "value": 1
+              "value": 0
             },
             {
               "date": "2026-11-22",
-              "value": 2
+              "value": 0
             },
             {
               "date": "2026-11-23",
@@ -399,15 +690,15 @@
             },
             {
               "date": "2026-11-24",
-              "value": 10
+              "value": 4
             },
             {
               "date": "2026-11-25",
-              "value": 12
+              "value": 2
             },
             {
               "date": "2026-11-26",
-              "value": 9
+              "value": 5
             },
             {
               "date": "2026-11-27",
@@ -415,15 +706,15 @@
             },
             {
               "date": "2026-11-28",
-              "value": 7
+              "value": 3
             },
             {
               "date": "2026-11-29",
-              "value": 8
+              "value": 4
             },
             {
               "date": "2026-11-30",
-              "value": 13
+              "value": 0
             },
             {
               "date": "2026-12-01",
@@ -431,11 +722,11 @@
             },
             {
               "date": "2026-12-02",
-              "value": 4
+              "value": 1
             },
             {
               "date": "2026-12-03",
-              "value": 1
+              "value": 0
             },
             {
               "date": "2026-12-04",
@@ -443,11 +734,11 @@
             },
             {
               "date": "2026-12-05",
-              "value": 1
+              "value": 0
             },
             {
               "date": "2026-12-06",
-              "value": 0
+              "value": 1
             },
             {
               "date": "2026-12-07",
@@ -455,11 +746,11 @@
             },
             {
               "date": "2026-12-08",
-              "value": 2
+              "value": 0
             },
             {
               "date": "2026-12-09",
-              "value": 0
+              "value": 1
             },
             {
               "date": "2026-12-10",
@@ -467,7 +758,7 @@
             },
             {
               "date": "2026-12-12",
-              "value": 0
+              "value": 2
             },
             {
               "date": "2026-12-13",
@@ -475,7 +766,7 @@
             },
             {
               "date": "2026-12-14",
-              "value": 0
+              "value": 1
             },
             {
               "date": "2026-12-15",
@@ -483,31 +774,30 @@
             },
             {
               "date": "2026-12-16",
-              "value": 4
+              "value": 3
             },
             {
               "date": "2026-12-17",
-              "value": 1
+              "value": 0
             },
             {
               "date": "2026-12-19",
-              "value": 0
+              "value": 1
             }
           ]
         }
       ],
       "errors": [
-        "venezuela: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela&mode=timelinevolraw&format=json&timespan=90d",
         "maduro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+maduro&mode=timelinevolraw&format=json&timespan=90d",
-        "sanctions: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28sanction+OR+sanci%C3%B3n+OR+ofac+OR+chevron%29&mode=timelinevolraw&format=json&timespan=90d"
+        "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 53135
+      "_ms": 65693
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-19T11:38:22+00:00",
+      "fetchedAt": "2026-12-19T16:40:34+00:00",
       "asOf": "2026-12-18",
       "total": 319,
       "categories": {
@@ -517,13 +807,13 @@
         "Militares": 140,
         "Adolescentes": 0
       },
-      "_ms": 430
+      "_ms": 402
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-19T11:38:23.041Z",
+      "fetchedAt": "2026-12-19T16:40:34.566Z",
       "sources": {
         "polymarket": {
           "ok": true,
@@ -591,10 +881,10 @@
           "id": "mf-SnRqRU56N8",
           "title": "Presidential Election in Venezuela by EOY 2026?",
           "source": "Manifold",
-          "prob": 2.5193653682287613,
+          "prob": 2.4803782320122325,
           "liquidityUsd": 1000,
-          "volumeUsd": 10607.171281251565,
-          "traders": 43,
+          "volumeUsd": 10657.171281251565,
+          "traders": 44,
           "url": "https://manifold.markets/SqrtMinusOne/presidential-election-in-venezuela",
           "slug": "presidential-election-in-venezuela",
           "category": null,
@@ -656,9 +946,9 @@
           "id": "mf-c2CEyuLIEZ",
           "title": "Will we learn by 2027 that Maduro’s ouster was an internal coup with US assistance?",
           "source": "Manifold",
-          "prob": 6.938046718630758,
+          "prob": 6.1954549135536405,
           "liquidityUsd": 695,
-          "volumeUsd": 4482.825284912716,
+          "volumeUsd": 4537.825284912716,
           "traders": 34,
           "url": "https://manifold.markets/MachiNi/will-we-learn-by-2027-that-maduros",
           "slug": "will-we-learn-by-2027-that-maduros",
@@ -812,9 +1102,9 @@
           "id": "mf-8Q5APAlhl6",
           "title": "Will Maduro have a trial in USA during 2026?",
           "source": "Manifold",
-          "prob": 1.9228480500437188,
+          "prob": 1.4685439891389722,
           "liquidityUsd": 100,
-          "volumeUsd": 2585.462487218613,
+          "volumeUsd": 2690.462487218613,
           "traders": 24,
           "url": "https://manifold.markets/SebastiánOrtega/will-maduro-have-a-trial-in-usa-dur",
           "slug": "will-maduro-have-a-trial-in-usa-dur",
@@ -838,10 +1128,10 @@
           "id": "mf-OluRnIILtd",
           "title": "Will former Venezuelan president Nicolaus Maduro come back to power in 2026",
           "source": "Manifold",
-          "prob": 25.556173489967353,
+          "prob": 26.246802903307398,
           "liquidityUsd": 100,
-          "volumeUsd": 6409.300282309652,
-          "traders": 42,
+          "volumeUsd": 6557.704564988127,
+          "traders": 44,
           "url": "https://manifold.markets/100Anonymous/will-former-venezuelan-president-ni",
           "slug": "will-former-venezuelan-president-ni",
           "category": null,
@@ -900,7 +1190,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 509
+      "_ms": 529
     }
   }
 }
