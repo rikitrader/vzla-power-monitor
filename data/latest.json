@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-19T20:57:43+00:00",
+  "snapshotAt": "2026-12-20T03:59:58+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,318 +196,27 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 3322
+      "_ms": 4237
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "source": "GDELT 2.0 DOC API",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
       "timespan": "90d",
-      "queries": [
-        {
-          "key": "sanctions",
-          "label": "Sanciones / OFAC",
-          "query": "venezuela (sanction OR sanción OR ofac OR chevron)",
-          "series": [
-            {
-              "date": "2026-09-21",
-              "value": 8
-            },
-            {
-              "date": "2026-09-22",
-              "value": 19
-            },
-            {
-              "date": "2026-09-23",
-              "value": 18
-            },
-            {
-              "date": "2026-09-24",
-              "value": 10
-            },
-            {
-              "date": "2026-09-25",
-              "value": 3
-            },
-            {
-              "date": "2026-09-27",
-              "value": 11
-            },
-            {
-              "date": "2026-09-28",
-              "value": 15
-            },
-            {
-              "date": "2026-09-29",
-              "value": 25
-            },
-            {
-              "date": "2026-09-30",
-              "value": 16
-            },
-            {
-              "date": "2026-10-01",
-              "value": 32
-            },
-            {
-              "date": "2026-10-02",
-              "value": 6
-            },
-            {
-              "date": "2026-10-06",
-              "value": 0
-            },
-            {
-              "date": "2026-10-08",
-              "value": 0
-            },
-            {
-              "date": "2026-10-10",
-              "value": 1
-            },
-            {
-              "date": "2026-10-15",
-              "value": 15
-            },
-            {
-              "date": "2026-10-16",
-              "value": 17
-            },
-            {
-              "date": "2026-10-17",
-              "value": 4
-            },
-            {
-              "date": "2026-10-18",
-              "value": 4
-            },
-            {
-              "date": "2026-10-19",
-              "value": 16
-            },
-            {
-              "date": "2026-10-20",
-              "value": 12
-            },
-            {
-              "date": "2026-10-21",
-              "value": 10
-            },
-            {
-              "date": "2026-10-22",
-              "value": 2
-            },
-            {
-              "date": "2026-10-23",
-              "value": 3
-            },
-            {
-              "date": "2026-10-24",
-              "value": 10
-            },
-            {
-              "date": "2026-10-25",
-              "value": 6
-            },
-            {
-              "date": "2026-10-26",
-              "value": 0
-            },
-            {
-              "date": "2026-10-27",
-              "value": 0
-            },
-            {
-              "date": "2026-11-03",
-              "value": 1
-            },
-            {
-              "date": "2026-11-04",
-              "value": 0
-            },
-            {
-              "date": "2026-11-05",
-              "value": 3
-            },
-            {
-              "date": "2026-11-06",
-              "value": 3
-            },
-            {
-              "date": "2026-11-07",
-              "value": 1
-            },
-            {
-              "date": "2026-11-08",
-              "value": 7
-            },
-            {
-              "date": "2026-11-09",
-              "value": 1
-            },
-            {
-              "date": "2026-11-10",
-              "value": 5
-            },
-            {
-              "date": "2026-11-11",
-              "value": 4
-            },
-            {
-              "date": "2026-11-12",
-              "value": 3
-            },
-            {
-              "date": "2026-11-13",
-              "value": 0
-            },
-            {
-              "date": "2026-11-14",
-              "value": 0
-            },
-            {
-              "date": "2026-11-15",
-              "value": 1
-            },
-            {
-              "date": "2026-11-16",
-              "value": 0
-            },
-            {
-              "date": "2026-11-18",
-              "value": 3
-            },
-            {
-              "date": "2026-11-19",
-              "value": 0
-            },
-            {
-              "date": "2026-11-20",
-              "value": 2
-            },
-            {
-              "date": "2026-11-21",
-              "value": 0
-            },
-            {
-              "date": "2026-11-22",
-              "value": 0
-            },
-            {
-              "date": "2026-11-23",
-              "value": 0
-            },
-            {
-              "date": "2026-11-24",
-              "value": 4
-            },
-            {
-              "date": "2026-11-25",
-              "value": 2
-            },
-            {
-              "date": "2026-11-26",
-              "value": 5
-            },
-            {
-              "date": "2026-11-27",
-              "value": 4
-            },
-            {
-              "date": "2026-11-28",
-              "value": 3
-            },
-            {
-              "date": "2026-11-29",
-              "value": 4
-            },
-            {
-              "date": "2026-11-30",
-              "value": 0
-            },
-            {
-              "date": "2026-12-01",
-              "value": 1
-            },
-            {
-              "date": "2026-12-02",
-              "value": 1
-            },
-            {
-              "date": "2026-12-03",
-              "value": 0
-            },
-            {
-              "date": "2026-12-04",
-              "value": 1
-            },
-            {
-              "date": "2026-12-05",
-              "value": 0
-            },
-            {
-              "date": "2026-12-06",
-              "value": 1
-            },
-            {
-              "date": "2026-12-07",
-              "value": 0
-            },
-            {
-              "date": "2026-12-08",
-              "value": 0
-            },
-            {
-              "date": "2026-12-09",
-              "value": 1
-            },
-            {
-              "date": "2026-12-10",
-              "value": 0
-            },
-            {
-              "date": "2026-12-12",
-              "value": 2
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0
-            },
-            {
-              "date": "2026-12-14",
-              "value": 1
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0
-            },
-            {
-              "date": "2026-12-16",
-              "value": 3
-            },
-            {
-              "date": "2026-12-17",
-              "value": 0
-            },
-            {
-              "date": "2026-12-19",
-              "value": 1
-            }
-          ]
-        }
-      ],
+      "queries": [],
       "errors": [
         "venezuela: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela&mode=timelinevolraw&format=json&timespan=90d",
         "maduro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+maduro&mode=timelinevolraw&format=json&timespan=90d",
-        "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d"
+        "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d",
+        "sanctions: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=25)"
       ],
-      "_ms": 42973
+      "_ms": 72072
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-19T20:58:30+00:00",
+      "fetchedAt": "2026-12-20T04:01:15+00:00",
       "asOf": "2026-12-18",
       "total": 319,
       "categories": {
@@ -517,13 +226,13 @@
         "Militares": 140,
         "Adolescentes": 0
       },
-      "_ms": 422
+      "_ms": 521
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-19T20:58:30.850Z",
+      "fetchedAt": "2026-12-20T04:01:15.743Z",
       "sources": {
         "polymarket": {
           "ok": true,
@@ -591,12 +300,25 @@
           "id": "mf-SnRqRU56N8",
           "title": "Presidential Election in Venezuela by EOY 2026?",
           "source": "Manifold",
-          "prob": 2.4803782320122325,
+          "prob": 1.857278509502878,
           "liquidityUsd": 1000,
-          "volumeUsd": 10657.171281251565,
-          "traders": 44,
+          "volumeUsd": 11657.171281251565,
+          "traders": 45,
           "url": "https://manifold.markets/SqrtMinusOne/presidential-election-in-venezuela",
           "slug": "presidential-election-in-venezuela",
+          "category": null,
+          "resolutionDate": "2026-12-31T23:59:00.000Z"
+        },
+        {
+          "id": "mf-OAuqZIEIEz",
+          "title": "Free & Fair Presidential Election in Venezuela by EOY 2026?",
+          "source": "Manifold",
+          "prob": 2.700371661979112,
+          "liquidityUsd": 1000,
+          "volumeUsd": 6554.572143900117,
+          "traders": 24,
+          "url": "https://manifold.markets/B/free-fair-presidential-election-in",
+          "slug": "free-fair-presidential-election-in",
           "category": null,
           "resolutionDate": "2026-12-31T23:59:00.000Z"
         },
@@ -610,19 +332,6 @@
           "traders": 72,
           "url": "https://manifold.markets/Panfilo/will-venezuela-enter-a-new-hot-war",
           "slug": "will-venezuela-enter-a-new-hot-war",
-          "category": null,
-          "resolutionDate": "2026-12-31T23:59:00.000Z"
-        },
-        {
-          "id": "mf-OAuqZIEIEz",
-          "title": "Free & Fair Presidential Election in Venezuela by EOY 2026?",
-          "source": "Manifold",
-          "prob": 4.70058310547184,
-          "liquidityUsd": 1000,
-          "volumeUsd": 5054.572143900117,
-          "traders": 23,
-          "url": "https://manifold.markets/B/free-fair-presidential-election-in",
-          "slug": "free-fair-presidential-election-in",
           "category": null,
           "resolutionDate": "2026-12-31T23:59:00.000Z"
         },
@@ -838,10 +547,10 @@
           "id": "mf-OluRnIILtd",
           "title": "Will former Venezuelan president Nicolaus Maduro come back to power in 2026",
           "source": "Manifold",
-          "prob": 36.00000000000001,
+          "prob": 14.935644321261082,
           "liquidityUsd": 100,
-          "volumeUsd": 8093.108156080363,
-          "traders": 45,
+          "volumeUsd": 9038.554913292535,
+          "traders": 51,
           "url": "https://manifold.markets/100Anonymous/will-former-venezuelan-president-ni",
           "slug": "will-former-venezuelan-president-ni",
           "category": null,
@@ -900,7 +609,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 426
+      "_ms": 467
     }
   }
 }
