@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-23T13:16:06+00:00",
+  "snapshotAt": "2026-12-23T22:39:29+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,7 +196,7 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 3437
+      "_ms": 4393
     },
     "gdelt": {
       "ok": true,
@@ -497,14 +497,14 @@
         "maduro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+maduro&mode=timelinevolraw&format=json&timespan=90d",
         "sanctions: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28sanction+OR+sanci%C3%B3n+OR+ofac+OR+chevron%29&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 57923
+      "_ms": 54202
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-23T13:17:08+00:00",
-      "asOf": "2026-12-19",
+      "fetchedAt": "2026-12-23T22:40:29+00:00",
+      "asOf": "2026-12-22",
       "total": 319,
       "categories": {
         "Civiles": 875,
@@ -513,13 +513,13 @@
         "Militares": 140,
         "Adolescentes": 0
       },
-      "_ms": 502
+      "_ms": 661
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-23T13:17:08.767Z",
+      "fetchedAt": "2026-12-23T22:40:29.539Z",
       "sources": {
         "polymarket": {
           "ok": true,
@@ -536,7 +536,7 @@
           "title": "Will the U.S. invade Venezuela by December 31, 2026?",
           "source": "Polymarket",
           "prob": 0.15,
-          "liquidityUsd": 71399.755343,
+          "liquidityUsd": 71854.193303,
           "volumeUsd": 319262.564986,
           "traders": 3.17,
           "url": "https://polymarket.com/event/will-the-us-invade-venezuela-by-december-31-2026",
@@ -561,9 +561,9 @@
           "id": "mf-l52E9LtA06",
           "title": "Will Trump or his family benefit financially from US control of Venezuela by end of year?",
           "source": "Manifold",
-          "prob": 35.965760551327996,
+          "prob": 34.00000000000001,
           "liquidityUsd": 1000,
-          "volumeUsd": 4622.770945553371,
+          "volumeUsd": 4681.745211432764,
           "traders": 41,
           "url": "https://manifold.markets/robert/will-trump-or-his-family-benefit-fi",
           "slug": "will-trump-or-his-family-benefit-fi",
@@ -626,9 +626,9 @@
           "id": "mf-ttdOSsIt0g",
           "title": "Will Venezuela enter a new hot war with anyone by the end of 2026?",
           "source": "Manifold",
-          "prob": 3.563831268059127,
+          "prob": 3.498682916718041,
           "liquidityUsd": 1000,
-          "volumeUsd": 21123.66257906433,
+          "volumeUsd": 21173.66257906433,
           "traders": 72,
           "url": "https://manifold.markets/Panfilo/will-venezuela-enter-a-new-hot-war",
           "slug": "will-venezuela-enter-a-new-hot-war",
@@ -743,9 +743,9 @@
           "id": "mf-nR0AhUQELQ",
           "title": "Will Maduro escape prosecution through a deal with the US government?",
           "source": "Manifold",
-          "prob": 18.000000000000014,
+          "prob": 10.999999999999995,
           "liquidityUsd": 125,
-          "volumeUsd": 697.9004340755464,
+          "volumeUsd": 792.1521225284671,
           "traders": 22,
           "url": "https://manifold.markets/bens/will-maduro-escape-prosecution-thro",
           "slug": "will-maduro-escape-prosecution-thro",
@@ -909,7 +909,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 488
+      "_ms": 396
     }
   }
 }
