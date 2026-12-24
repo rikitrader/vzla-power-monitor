@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-24T13:26:21+00:00",
+  "snapshotAt": "2026-12-24T22:34:18+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,7 +196,7 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 3021
+      "_ms": 4364
     },
     "gdelt": {
       "ok": true,
@@ -205,37 +205,37 @@
       "timespan": "90d",
       "queries": [
         {
-          "key": "maduro",
-          "label": "Maduro / régimen",
-          "query": "venezuela maduro",
+          "key": "protests",
+          "label": "Protestas",
+          "query": "venezuela (protest OR protesta OR manifestación)",
           "series": [
             {
               "date": "2026-09-27",
-              "value": 31
+              "value": 25
             },
             {
               "date": "2026-09-28",
-              "value": 47
+              "value": 35
             },
             {
               "date": "2026-09-29",
-              "value": 37
+              "value": 18
             },
             {
               "date": "2026-09-30",
-              "value": 19
+              "value": 14
             },
             {
               "date": "2026-10-01",
-              "value": 52
+              "value": 22
             },
             {
               "date": "2026-10-02",
-              "value": 32
+              "value": 12
             },
             {
               "date": "2026-10-06",
-              "value": 1
+              "value": 0
             },
             {
               "date": "2026-10-08",
@@ -247,23 +247,23 @@
             },
             {
               "date": "2026-10-15",
-              "value": 64
+              "value": 16
             },
             {
               "date": "2026-10-16",
-              "value": 41
+              "value": 20
             },
             {
               "date": "2026-10-17",
-              "value": 21
+              "value": 15
             },
             {
               "date": "2026-10-18",
-              "value": 13
+              "value": 3
             },
             {
               "date": "2026-10-19",
-              "value": 19
+              "value": 20
             },
             {
               "date": "2026-10-20",
@@ -271,27 +271,27 @@
             },
             {
               "date": "2026-10-21",
-              "value": 19
+              "value": 17
             },
             {
               "date": "2026-10-22",
-              "value": 39
+              "value": 26
             },
             {
               "date": "2026-10-23",
-              "value": 24
+              "value": 31
             },
             {
               "date": "2026-10-24",
-              "value": 21
+              "value": 5
             },
             {
               "date": "2026-10-25",
-              "value": 49
+              "value": 38
             },
             {
               "date": "2026-10-26",
-              "value": 2
+              "value": 1
             },
             {
               "date": "2026-10-27",
@@ -299,7 +299,7 @@
             },
             {
               "date": "2026-11-03",
-              "value": 7
+              "value": 0
             },
             {
               "date": "2026-11-04",
@@ -307,19 +307,19 @@
             },
             {
               "date": "2026-11-05",
-              "value": 5
+              "value": 2
             },
             {
               "date": "2026-11-06",
-              "value": 26
+              "value": 7
             },
             {
               "date": "2026-11-07",
-              "value": 15
+              "value": 5
             },
             {
               "date": "2026-11-08",
-              "value": 2
+              "value": 3
             },
             {
               "date": "2026-11-09",
@@ -327,19 +327,19 @@
             },
             {
               "date": "2026-11-10",
-              "value": 130
+              "value": 1
             },
             {
               "date": "2026-11-11",
-              "value": 58
+              "value": 6
             },
             {
               "date": "2026-11-12",
-              "value": 7
+              "value": 5
             },
             {
               "date": "2026-11-13",
-              "value": 4
+              "value": 0
             },
             {
               "date": "2026-11-14",
@@ -347,7 +347,7 @@
             },
             {
               "date": "2026-11-15",
-              "value": 0
+              "value": 1
             },
             {
               "date": "2026-11-16",
@@ -355,59 +355,59 @@
             },
             {
               "date": "2026-11-18",
-              "value": 2
+              "value": 0
             },
             {
               "date": "2026-11-19",
-              "value": 2
+              "value": 1
             },
             {
               "date": "2026-11-20",
-              "value": 10
+              "value": 1
             },
             {
               "date": "2026-11-21",
-              "value": 4
+              "value": 1
             },
             {
               "date": "2026-11-22",
-              "value": 3
+              "value": 2
             },
             {
               "date": "2026-11-23",
-              "value": 1
+              "value": 0
             },
             {
               "date": "2026-11-24",
-              "value": 18
+              "value": 10
             },
             {
               "date": "2026-11-25",
-              "value": 8
+              "value": 12
             },
             {
               "date": "2026-11-26",
-              "value": 3
-            },
-            {
-              "date": "2026-11-27",
-              "value": 7
-            },
-            {
-              "date": "2026-11-28",
               "value": 9
             },
             {
+              "date": "2026-11-27",
+              "value": 4
+            },
+            {
+              "date": "2026-11-28",
+              "value": 7
+            },
+            {
               "date": "2026-11-29",
-              "value": 1
+              "value": 8
             },
             {
               "date": "2026-11-30",
-              "value": 6
+              "value": 13
             },
             {
               "date": "2026-12-01",
-              "value": 3
+              "value": 1
             },
             {
               "date": "2026-12-02",
@@ -415,31 +415,31 @@
             },
             {
               "date": "2026-12-03",
-              "value": 6
+              "value": 1
             },
             {
               "date": "2026-12-04",
-              "value": 12
+              "value": 1
             },
             {
               "date": "2026-12-05",
-              "value": 2
+              "value": 1
             },
             {
               "date": "2026-12-06",
-              "value": 9
+              "value": 0
             },
             {
               "date": "2026-12-07",
-              "value": 2
+              "value": 0
             },
             {
               "date": "2026-12-08",
-              "value": 3
+              "value": 2
             },
             {
               "date": "2026-12-09",
-              "value": 4
+              "value": 0
             },
             {
               "date": "2026-12-10",
@@ -459,7 +459,7 @@
             },
             {
               "date": "2026-12-15",
-              "value": 6
+              "value": 0
             },
             {
               "date": "2026-12-16",
@@ -467,27 +467,27 @@
             },
             {
               "date": "2026-12-17",
-              "value": 2
-            },
-            {
-              "date": "2026-12-19",
-              "value": 12
-            },
-            {
-              "date": "2026-12-20",
               "value": 1
             },
             {
+              "date": "2026-12-19",
+              "value": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 0
+            },
+            {
               "date": "2026-12-21",
-              "value": 9
+              "value": 8
             },
             {
               "date": "2026-12-22",
-              "value": 10
+              "value": 8
             },
             {
               "date": "2026-12-23",
-              "value": 2
+              "value": 0
             },
             {
               "date": "2026-12-24",
@@ -789,15 +789,15 @@
       ],
       "errors": [
         "venezuela: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela&mode=timelinevolraw&format=json&timespan=90d",
-        "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d"
+        "maduro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+maduro&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 83943
+      "_ms": 74575
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-24T13:27:48+00:00",
+      "fetchedAt": "2026-12-24T22:35:38+00:00",
       "asOf": "2026-12-22",
       "total": 319,
       "categories": {
@@ -807,17 +807,17 @@
         "Militares": 140,
         "Adolescentes": 0
       },
-      "_ms": 407
+      "_ms": 577
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-24T13:27:48.799Z",
+      "fetchedAt": "2026-12-24T22:35:39.030Z",
       "sources": {
         "polymarket": {
           "ok": true,
-          "count": 0
+          "count": 1
         },
         "manifold": {
           "ok": true,
@@ -825,6 +825,19 @@
         }
       },
       "markets": [
+        {
+          "id": "pm-1107737",
+          "title": "Will the U.S. invade Venezuela by December 31, 2026?",
+          "source": "Polymarket",
+          "prob": 0.2,
+          "liquidityUsd": 74724.73697,
+          "volumeUsd": 319699.264986,
+          "traders": 436.7,
+          "url": "https://polymarket.com/event/will-the-us-invade-venezuela-by-december-31-2026",
+          "slug": "will-the-us-invade-venezuela-by-december-31-2026",
+          "category": null,
+          "resolutionDate": "2027-01-01T04:59:00Z"
+        },
         {
           "id": "mf-eRy26fcDdHYMEl7k8rKe",
           "title": "Will there be a civil war in Venezuela before 2050?",
@@ -842,9 +855,9 @@
           "id": "mf-l52E9LtA06",
           "title": "Will Trump or his family benefit financially from US control of Venezuela by end of year?",
           "source": "Manifold",
-          "prob": 34.00000000000001,
+          "prob": 35.000000000000014,
           "liquidityUsd": 1000,
-          "volumeUsd": 4681.745211432764,
+          "volumeUsd": 4906.489414808838,
           "traders": 41,
           "url": "https://manifold.markets/robert/will-trump-or-his-family-benefit-fi",
           "slug": "will-trump-or-his-family-benefit-fi",
@@ -985,9 +998,9 @@
           "id": "mf-ALcgNZ8P0y",
           "title": "Will Trump visit Venezuela in 2026?",
           "source": "Manifold",
-          "prob": 1.5362563696672733,
+          "prob": 0.9999999999999997,
           "liquidityUsd": 279,
-          "volumeUsd": 10881.99248350171,
+          "volumeUsd": 11153.46447778302,
           "traders": 62,
           "url": "https://manifold.markets/Jack1/will-trump-venezuela-in-2026",
           "slug": "will-trump-venezuela-in-2026",
@@ -1128,9 +1141,9 @@
           "id": "mf-OluRnIILtd",
           "title": "Will former Venezuelan president Nicolaus Maduro come back to power in 2026",
           "source": "Manifold",
-          "prob": 2.376418299940563,
+          "prob": 1.4590053940237304,
           "liquidityUsd": 100,
-          "volumeUsd": 9936.168922644581,
+          "volumeUsd": 10255.1867657851,
           "traders": 56,
           "url": "https://manifold.markets/100Anonymous/will-former-venezuelan-president-ni",
           "slug": "will-former-venezuelan-president-ni",
@@ -1190,7 +1203,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 363
+      "_ms": 772
     }
   }
 }
