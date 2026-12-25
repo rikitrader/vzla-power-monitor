@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-25T04:59:14+00:00",
+  "snapshotAt": "2026-12-25T13:15:15+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,27 +196,322 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 3941
+      "_ms": 3390
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "source": "GDELT 2.0 DOC API",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
       "timespan": "90d",
-      "queries": [],
+      "queries": [
+        {
+          "key": "protests",
+          "label": "Protestas",
+          "query": "venezuela (protest OR protesta OR manifestación)",
+          "series": [
+            {
+              "date": "2026-09-27",
+              "value": 25
+            },
+            {
+              "date": "2026-09-28",
+              "value": 35
+            },
+            {
+              "date": "2026-09-29",
+              "value": 18
+            },
+            {
+              "date": "2026-09-30",
+              "value": 14
+            },
+            {
+              "date": "2026-10-01",
+              "value": 22
+            },
+            {
+              "date": "2026-10-02",
+              "value": 12
+            },
+            {
+              "date": "2026-10-06",
+              "value": 0
+            },
+            {
+              "date": "2026-10-08",
+              "value": 0
+            },
+            {
+              "date": "2026-10-10",
+              "value": 0
+            },
+            {
+              "date": "2026-10-15",
+              "value": 16
+            },
+            {
+              "date": "2026-10-16",
+              "value": 20
+            },
+            {
+              "date": "2026-10-17",
+              "value": 15
+            },
+            {
+              "date": "2026-10-18",
+              "value": 3
+            },
+            {
+              "date": "2026-10-19",
+              "value": 20
+            },
+            {
+              "date": "2026-10-20",
+              "value": 23
+            },
+            {
+              "date": "2026-10-21",
+              "value": 17
+            },
+            {
+              "date": "2026-10-22",
+              "value": 26
+            },
+            {
+              "date": "2026-10-23",
+              "value": 31
+            },
+            {
+              "date": "2026-10-24",
+              "value": 5
+            },
+            {
+              "date": "2026-10-25",
+              "value": 38
+            },
+            {
+              "date": "2026-10-26",
+              "value": 1
+            },
+            {
+              "date": "2026-10-27",
+              "value": 0
+            },
+            {
+              "date": "2026-11-03",
+              "value": 0
+            },
+            {
+              "date": "2026-11-04",
+              "value": 0
+            },
+            {
+              "date": "2026-11-05",
+              "value": 2
+            },
+            {
+              "date": "2026-11-06",
+              "value": 7
+            },
+            {
+              "date": "2026-11-07",
+              "value": 5
+            },
+            {
+              "date": "2026-11-08",
+              "value": 3
+            },
+            {
+              "date": "2026-11-09",
+              "value": 4
+            },
+            {
+              "date": "2026-11-10",
+              "value": 1
+            },
+            {
+              "date": "2026-11-11",
+              "value": 6
+            },
+            {
+              "date": "2026-11-12",
+              "value": 5
+            },
+            {
+              "date": "2026-11-13",
+              "value": 0
+            },
+            {
+              "date": "2026-11-14",
+              "value": 1
+            },
+            {
+              "date": "2026-11-15",
+              "value": 1
+            },
+            {
+              "date": "2026-11-16",
+              "value": 0
+            },
+            {
+              "date": "2026-11-18",
+              "value": 0
+            },
+            {
+              "date": "2026-11-19",
+              "value": 1
+            },
+            {
+              "date": "2026-11-20",
+              "value": 1
+            },
+            {
+              "date": "2026-11-21",
+              "value": 1
+            },
+            {
+              "date": "2026-11-22",
+              "value": 2
+            },
+            {
+              "date": "2026-11-23",
+              "value": 0
+            },
+            {
+              "date": "2026-11-24",
+              "value": 10
+            },
+            {
+              "date": "2026-11-25",
+              "value": 12
+            },
+            {
+              "date": "2026-11-26",
+              "value": 9
+            },
+            {
+              "date": "2026-11-27",
+              "value": 4
+            },
+            {
+              "date": "2026-11-28",
+              "value": 7
+            },
+            {
+              "date": "2026-11-29",
+              "value": 8
+            },
+            {
+              "date": "2026-11-30",
+              "value": 13
+            },
+            {
+              "date": "2026-12-01",
+              "value": 1
+            },
+            {
+              "date": "2026-12-02",
+              "value": 4
+            },
+            {
+              "date": "2026-12-03",
+              "value": 1
+            },
+            {
+              "date": "2026-12-04",
+              "value": 1
+            },
+            {
+              "date": "2026-12-05",
+              "value": 1
+            },
+            {
+              "date": "2026-12-06",
+              "value": 0
+            },
+            {
+              "date": "2026-12-07",
+              "value": 0
+            },
+            {
+              "date": "2026-12-08",
+              "value": 2
+            },
+            {
+              "date": "2026-12-09",
+              "value": 0
+            },
+            {
+              "date": "2026-12-10",
+              "value": 0
+            },
+            {
+              "date": "2026-12-12",
+              "value": 0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 0
+            },
+            {
+              "date": "2026-12-14",
+              "value": 0
+            },
+            {
+              "date": "2026-12-15",
+              "value": 0
+            },
+            {
+              "date": "2026-12-16",
+              "value": 4
+            },
+            {
+              "date": "2026-12-17",
+              "value": 1
+            },
+            {
+              "date": "2026-12-19",
+              "value": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 0
+            },
+            {
+              "date": "2026-12-21",
+              "value": 8
+            },
+            {
+              "date": "2026-12-22",
+              "value": 8
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0
+            },
+            {
+              "date": "2026-12-25",
+              "value": 1
+            }
+          ]
+        }
+      ],
       "errors": [
         "venezuela: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela&mode=timelinevolraw&format=json&timespan=90d",
         "maduro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+maduro&mode=timelinevolraw&format=json&timespan=90d",
-        "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d",
         "sanctions: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28sanction+OR+sanci%C3%B3n+OR+ofac+OR+chevron%29&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 38562
+      "_ms": 67813
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-25T04:59:57+00:00",
+      "fetchedAt": "2026-12-25T13:16:26+00:00",
       "asOf": "2026-12-22",
       "total": 92,
       "categories": {
@@ -226,17 +521,17 @@
         "Militares": 8,
         "Adolescentes": 0
       },
-      "_ms": 559
+      "_ms": 528
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-25T04:59:57.712Z",
+      "fetchedAt": "2026-12-25T13:16:27.339Z",
       "sources": {
         "polymarket": {
           "ok": true,
-          "count": 0
+          "count": 1
         },
         "manifold": {
           "ok": true,
@@ -244,6 +539,19 @@
         }
       },
       "markets": [
+        {
+          "id": "pm-1107737",
+          "title": "Will the U.S. invade Venezuela by December 31, 2026?",
+          "source": "Polymarket",
+          "prob": 0.2,
+          "liquidityUsd": 74439.50016,
+          "volumeUsd": 319703.464986,
+          "traders": 4.2,
+          "url": "https://polymarket.com/event/will-the-us-invade-venezuela-by-december-31-2026",
+          "slug": "will-the-us-invade-venezuela-by-december-31-2026",
+          "category": null,
+          "resolutionDate": "2027-01-01T04:59:00Z"
+        },
         {
           "id": "mf-eRy26fcDdHYMEl7k8rKe",
           "title": "Will there be a civil war in Venezuela before 2050?",
@@ -261,10 +569,10 @@
           "id": "mf-l52E9LtA06",
           "title": "Will Trump or his family benefit financially from US control of Venezuela by end of year?",
           "source": "Manifold",
-          "prob": 35.000000000000014,
+          "prob": 37.07171622551794,
           "liquidityUsd": 1000,
-          "volumeUsd": 4906.489414808838,
-          "traders": 41,
+          "volumeUsd": 4983.489414808838,
+          "traders": 42,
           "url": "https://manifold.markets/robert/will-trump-or-his-family-benefit-fi",
           "slug": "will-trump-or-his-family-benefit-fi",
           "category": null,
@@ -609,7 +917,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 526
+      "_ms": 602
     }
   }
 }
