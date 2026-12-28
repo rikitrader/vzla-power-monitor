@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-27T21:56:43+00:00",
+  "snapshotAt": "2026-12-28T05:13:05+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,7 +196,7 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 4087
+      "_ms": 3200
     },
     "gdelt": {
       "ok": true,
@@ -205,313 +205,313 @@
       "timespan": "90d",
       "queries": [
         {
-          "key": "venezuela",
-          "label": "Cobertura general",
-          "query": "venezuela",
+          "key": "protests",
+          "label": "Protestas",
+          "query": "venezuela (protest OR protesta OR manifestación)",
           "series": [
             {
-              "date": "2026-09-29",
-              "value": 586
-            },
-            {
               "date": "2026-09-30",
-              "value": 600
-            },
-            {
-              "date": "2026-10-01",
-              "value": 1057
-            },
-            {
-              "date": "2026-10-02",
-              "value": 337
-            },
-            {
-              "date": "2026-10-06",
-              "value": 9
-            },
-            {
-              "date": "2026-10-08",
-              "value": 4
-            },
-            {
-              "date": "2026-10-10",
-              "value": 16
-            },
-            {
-              "date": "2026-10-15",
-              "value": 750
-            },
-            {
-              "date": "2026-10-16",
-              "value": 883
-            },
-            {
-              "date": "2026-10-17",
-              "value": 491
-            },
-            {
-              "date": "2026-10-18",
-              "value": 469
-            },
-            {
-              "date": "2026-10-19",
-              "value": 756
-            },
-            {
-              "date": "2026-10-20",
-              "value": 694
-            },
-            {
-              "date": "2026-10-21",
-              "value": 842
-            },
-            {
-              "date": "2026-10-22",
-              "value": 717
-            },
-            {
-              "date": "2026-10-23",
-              "value": 365
-            },
-            {
-              "date": "2026-10-24",
-              "value": 468
-            },
-            {
-              "date": "2026-10-25",
-              "value": 189
-            },
-            {
-              "date": "2026-10-26",
-              "value": 25
-            },
-            {
-              "date": "2026-10-27",
-              "value": 15
-            },
-            {
-              "date": "2026-11-03",
-              "value": 41
-            },
-            {
-              "date": "2026-11-04",
               "value": 14
             },
             {
-              "date": "2026-11-05",
-              "value": 67
+              "date": "2026-10-01",
+              "value": 22
             },
             {
-              "date": "2026-11-06",
-              "value": 339
+              "date": "2026-10-02",
+              "value": 12
             },
             {
-              "date": "2026-11-07",
-              "value": 235
+              "date": "2026-10-06",
+              "value": 0
             },
             {
-              "date": "2026-11-08",
-              "value": 178
+              "date": "2026-10-08",
+              "value": 0
             },
             {
-              "date": "2026-11-09",
-              "value": 77
+              "date": "2026-10-10",
+              "value": 0
             },
             {
-              "date": "2026-11-10",
-              "value": 367
+              "date": "2026-10-15",
+              "value": 16
             },
             {
-              "date": "2026-11-11",
-              "value": 363
+              "date": "2026-10-16",
+              "value": 20
             },
             {
-              "date": "2026-11-12",
-              "value": 142
+              "date": "2026-10-17",
+              "value": 15
             },
             {
-              "date": "2026-11-13",
-              "value": 35
-            },
-            {
-              "date": "2026-11-14",
-              "value": 28
-            },
-            {
-              "date": "2026-11-15",
-              "value": 6
-            },
-            {
-              "date": "2026-11-16",
+              "date": "2026-10-18",
               "value": 3
             },
             {
-              "date": "2026-11-18",
-              "value": 18
+              "date": "2026-10-19",
+              "value": 20
             },
             {
-              "date": "2026-11-19",
-              "value": 53
-            },
-            {
-              "date": "2026-11-20",
-              "value": 181
-            },
-            {
-              "date": "2026-11-21",
-              "value": 98
-            },
-            {
-              "date": "2026-11-22",
-              "value": 89
-            },
-            {
-              "date": "2026-11-23",
-              "value": 41
-            },
-            {
-              "date": "2026-11-24",
-              "value": 406
-            },
-            {
-              "date": "2026-11-25",
-              "value": 390
-            },
-            {
-              "date": "2026-11-26",
-              "value": 339
-            },
-            {
-              "date": "2026-11-27",
-              "value": 276
-            },
-            {
-              "date": "2026-11-28",
-              "value": 420
-            },
-            {
-              "date": "2026-11-29",
-              "value": 239
-            },
-            {
-              "date": "2026-11-30",
-              "value": 353
-            },
-            {
-              "date": "2026-12-01",
-              "value": 96
-            },
-            {
-              "date": "2026-12-02",
-              "value": 176
-            },
-            {
-              "date": "2026-12-03",
-              "value": 113
-            },
-            {
-              "date": "2026-12-04",
-              "value": 183
-            },
-            {
-              "date": "2026-12-05",
-              "value": 24
-            },
-            {
-              "date": "2026-12-06",
-              "value": 33
-            },
-            {
-              "date": "2026-12-07",
-              "value": 7
-            },
-            {
-              "date": "2026-12-08",
-              "value": 42
-            },
-            {
-              "date": "2026-12-09",
-              "value": 39
-            },
-            {
-              "date": "2026-12-10",
-              "value": 15
-            },
-            {
-              "date": "2026-12-12",
-              "value": 15
-            },
-            {
-              "date": "2026-12-13",
-              "value": 17
-            },
-            {
-              "date": "2026-12-14",
+              "date": "2026-10-20",
               "value": 23
             },
             {
-              "date": "2026-12-15",
-              "value": 41
-            },
-            {
-              "date": "2026-12-16",
-              "value": 56
-            },
-            {
-              "date": "2026-12-17",
-              "value": 10
-            },
-            {
-              "date": "2026-12-19",
-              "value": 45
-            },
-            {
-              "date": "2026-12-20",
+              "date": "2026-10-21",
               "value": 17
             },
             {
+              "date": "2026-10-22",
+              "value": 26
+            },
+            {
+              "date": "2026-10-23",
+              "value": 31
+            },
+            {
+              "date": "2026-10-24",
+              "value": 5
+            },
+            {
+              "date": "2026-10-25",
+              "value": 38
+            },
+            {
+              "date": "2026-10-26",
+              "value": 1
+            },
+            {
+              "date": "2026-10-27",
+              "value": 0
+            },
+            {
+              "date": "2026-11-03",
+              "value": 0
+            },
+            {
+              "date": "2026-11-04",
+              "value": 0
+            },
+            {
+              "date": "2026-11-05",
+              "value": 2
+            },
+            {
+              "date": "2026-11-06",
+              "value": 7
+            },
+            {
+              "date": "2026-11-07",
+              "value": 5
+            },
+            {
+              "date": "2026-11-08",
+              "value": 3
+            },
+            {
+              "date": "2026-11-09",
+              "value": 4
+            },
+            {
+              "date": "2026-11-10",
+              "value": 1
+            },
+            {
+              "date": "2026-11-11",
+              "value": 6
+            },
+            {
+              "date": "2026-11-12",
+              "value": 5
+            },
+            {
+              "date": "2026-11-13",
+              "value": 0
+            },
+            {
+              "date": "2026-11-14",
+              "value": 1
+            },
+            {
+              "date": "2026-11-15",
+              "value": 1
+            },
+            {
+              "date": "2026-11-16",
+              "value": 0
+            },
+            {
+              "date": "2026-11-18",
+              "value": 0
+            },
+            {
+              "date": "2026-11-19",
+              "value": 1
+            },
+            {
+              "date": "2026-11-20",
+              "value": 1
+            },
+            {
+              "date": "2026-11-21",
+              "value": 1
+            },
+            {
+              "date": "2026-11-22",
+              "value": 2
+            },
+            {
+              "date": "2026-11-23",
+              "value": 0
+            },
+            {
+              "date": "2026-11-24",
+              "value": 10
+            },
+            {
+              "date": "2026-11-25",
+              "value": 12
+            },
+            {
+              "date": "2026-11-26",
+              "value": 9
+            },
+            {
+              "date": "2026-11-27",
+              "value": 4
+            },
+            {
+              "date": "2026-11-28",
+              "value": 7
+            },
+            {
+              "date": "2026-11-29",
+              "value": 8
+            },
+            {
+              "date": "2026-11-30",
+              "value": 13
+            },
+            {
+              "date": "2026-12-01",
+              "value": 1
+            },
+            {
+              "date": "2026-12-02",
+              "value": 4
+            },
+            {
+              "date": "2026-12-03",
+              "value": 1
+            },
+            {
+              "date": "2026-12-04",
+              "value": 1
+            },
+            {
+              "date": "2026-12-05",
+              "value": 1
+            },
+            {
+              "date": "2026-12-06",
+              "value": 0
+            },
+            {
+              "date": "2026-12-07",
+              "value": 0
+            },
+            {
+              "date": "2026-12-08",
+              "value": 2
+            },
+            {
+              "date": "2026-12-09",
+              "value": 0
+            },
+            {
+              "date": "2026-12-10",
+              "value": 0
+            },
+            {
+              "date": "2026-12-12",
+              "value": 0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 0
+            },
+            {
+              "date": "2026-12-14",
+              "value": 0
+            },
+            {
+              "date": "2026-12-15",
+              "value": 0
+            },
+            {
+              "date": "2026-12-16",
+              "value": 4
+            },
+            {
+              "date": "2026-12-17",
+              "value": 1
+            },
+            {
+              "date": "2026-12-19",
+              "value": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 0
+            },
+            {
               "date": "2026-12-21",
-              "value": 50
+              "value": 8
             },
             {
               "date": "2026-12-22",
-              "value": 108
+              "value": 8
             },
             {
               "date": "2026-12-23",
-              "value": 30
+              "value": 0
             },
             {
               "date": "2026-12-24",
-              "value": 57
+              "value": 0
             },
             {
               "date": "2026-12-25",
-              "value": 18
+              "value": 1
             },
             {
               "date": "2026-12-26",
-              "value": 46
+              "value": 0
             },
             {
               "date": "2026-12-27",
-              "value": 599
+              "value": 10
+            },
+            {
+              "date": "2026-12-28",
+              "value": 1
             }
           ]
         }
       ],
       "errors": [
+        "venezuela: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela&mode=timelinevolraw&format=json&timespan=90d",
         "maduro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+maduro&mode=timelinevolraw&format=json&timespan=90d",
-        "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d",
         "sanctions: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28sanction+OR+sanci%C3%B3n+OR+ofac+OR+chevron%29&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 61056
+      "_ms": 54710
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-27T21:57:49+00:00",
+      "fetchedAt": "2026-12-28T05:14:04+00:00",
       "asOf": null,
       "total": 92,
       "categories": {
@@ -521,13 +521,13 @@
         "Militares": 8,
         "Adolescentes": 0
       },
-      "_ms": 592
+      "_ms": 414
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-27T21:57:49.945Z",
+      "fetchedAt": "2026-12-28T05:14:05.386Z",
       "sources": {
         "polymarket": {
           "ok": true,
@@ -751,9 +751,9 @@
           "id": "mf-9900A5APz8",
           "title": "Will Trump bomb Venezuela boats again before end of the year?",
           "source": "Manifold",
-          "prob": 87.54851902046416,
+          "prob": 88.86808104537302,
           "liquidityUsd": 100,
-          "volumeUsd": 702.3948399270065,
+          "volumeUsd": 703.5948399270065,
           "traders": 28,
           "url": "https://manifold.markets/PascalBlyau/will-trump-bomb-venezuela-boats-aga",
           "slug": "will-trump-bomb-venezuela-boats-aga",
@@ -842,9 +842,9 @@
           "id": "mf-OluRnIILtd",
           "title": "Will former Venezuelan president Nicolaus Maduro come back to power in 2026",
           "source": "Manifold",
-          "prob": 1.6438976426762322,
+          "prob": 17.437061851431295,
           "liquidityUsd": 100,
-          "volumeUsd": 10403.532825943223,
+          "volumeUsd": 10959.202825943225,
           "traders": 56,
           "url": "https://manifold.markets/100Anonymous/will-former-venezuelan-president-ni",
           "slug": "will-former-venezuelan-president-ni",
@@ -904,7 +904,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 611
+      "_ms": 1206
     }
   }
 }
