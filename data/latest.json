@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-28T18:09:27+00:00",
+  "snapshotAt": "2026-12-29T00:25:16+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,616 +196,27 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 4755
+      "_ms": 3958
     },
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "source": "GDELT 2.0 DOC API",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
       "timespan": "90d",
-      "queries": [
-        {
-          "key": "protests",
-          "label": "Protestas",
-          "query": "venezuela (protest OR protesta OR manifestación)",
-          "series": [
-            {
-              "date": "2026-09-30",
-              "value": 14
-            },
-            {
-              "date": "2026-10-01",
-              "value": 22
-            },
-            {
-              "date": "2026-10-02",
-              "value": 12
-            },
-            {
-              "date": "2026-10-06",
-              "value": 0
-            },
-            {
-              "date": "2026-10-08",
-              "value": 0
-            },
-            {
-              "date": "2026-10-10",
-              "value": 0
-            },
-            {
-              "date": "2026-10-15",
-              "value": 16
-            },
-            {
-              "date": "2026-10-16",
-              "value": 20
-            },
-            {
-              "date": "2026-10-17",
-              "value": 15
-            },
-            {
-              "date": "2026-10-18",
-              "value": 3
-            },
-            {
-              "date": "2026-10-19",
-              "value": 20
-            },
-            {
-              "date": "2026-10-20",
-              "value": 23
-            },
-            {
-              "date": "2026-10-21",
-              "value": 17
-            },
-            {
-              "date": "2026-10-22",
-              "value": 26
-            },
-            {
-              "date": "2026-10-23",
-              "value": 31
-            },
-            {
-              "date": "2026-10-24",
-              "value": 5
-            },
-            {
-              "date": "2026-10-25",
-              "value": 38
-            },
-            {
-              "date": "2026-10-26",
-              "value": 1
-            },
-            {
-              "date": "2026-10-27",
-              "value": 0
-            },
-            {
-              "date": "2026-11-03",
-              "value": 0
-            },
-            {
-              "date": "2026-11-04",
-              "value": 0
-            },
-            {
-              "date": "2026-11-05",
-              "value": 2
-            },
-            {
-              "date": "2026-11-06",
-              "value": 7
-            },
-            {
-              "date": "2026-11-07",
-              "value": 5
-            },
-            {
-              "date": "2026-11-08",
-              "value": 3
-            },
-            {
-              "date": "2026-11-09",
-              "value": 4
-            },
-            {
-              "date": "2026-11-10",
-              "value": 1
-            },
-            {
-              "date": "2026-11-11",
-              "value": 6
-            },
-            {
-              "date": "2026-11-12",
-              "value": 5
-            },
-            {
-              "date": "2026-11-13",
-              "value": 0
-            },
-            {
-              "date": "2026-11-14",
-              "value": 1
-            },
-            {
-              "date": "2026-11-15",
-              "value": 1
-            },
-            {
-              "date": "2026-11-16",
-              "value": 0
-            },
-            {
-              "date": "2026-11-18",
-              "value": 0
-            },
-            {
-              "date": "2026-11-19",
-              "value": 1
-            },
-            {
-              "date": "2026-11-20",
-              "value": 1
-            },
-            {
-              "date": "2026-11-21",
-              "value": 1
-            },
-            {
-              "date": "2026-11-22",
-              "value": 2
-            },
-            {
-              "date": "2026-11-23",
-              "value": 0
-            },
-            {
-              "date": "2026-11-24",
-              "value": 10
-            },
-            {
-              "date": "2026-11-25",
-              "value": 12
-            },
-            {
-              "date": "2026-11-26",
-              "value": 9
-            },
-            {
-              "date": "2026-11-27",
-              "value": 4
-            },
-            {
-              "date": "2026-11-28",
-              "value": 7
-            },
-            {
-              "date": "2026-11-29",
-              "value": 8
-            },
-            {
-              "date": "2026-11-30",
-              "value": 13
-            },
-            {
-              "date": "2026-12-01",
-              "value": 1
-            },
-            {
-              "date": "2026-12-02",
-              "value": 4
-            },
-            {
-              "date": "2026-12-03",
-              "value": 1
-            },
-            {
-              "date": "2026-12-04",
-              "value": 1
-            },
-            {
-              "date": "2026-12-05",
-              "value": 1
-            },
-            {
-              "date": "2026-12-06",
-              "value": 0
-            },
-            {
-              "date": "2026-12-07",
-              "value": 0
-            },
-            {
-              "date": "2026-12-08",
-              "value": 2
-            },
-            {
-              "date": "2026-12-09",
-              "value": 0
-            },
-            {
-              "date": "2026-12-10",
-              "value": 0
-            },
-            {
-              "date": "2026-12-12",
-              "value": 0
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0
-            },
-            {
-              "date": "2026-12-14",
-              "value": 0
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0
-            },
-            {
-              "date": "2026-12-16",
-              "value": 4
-            },
-            {
-              "date": "2026-12-17",
-              "value": 1
-            },
-            {
-              "date": "2026-12-19",
-              "value": 0
-            },
-            {
-              "date": "2026-12-20",
-              "value": 0
-            },
-            {
-              "date": "2026-12-21",
-              "value": 8
-            },
-            {
-              "date": "2026-12-22",
-              "value": 8
-            },
-            {
-              "date": "2026-12-23",
-              "value": 0
-            },
-            {
-              "date": "2026-12-24",
-              "value": 0
-            },
-            {
-              "date": "2026-12-25",
-              "value": 1
-            },
-            {
-              "date": "2026-12-26",
-              "value": 0
-            },
-            {
-              "date": "2026-12-27",
-              "value": 10
-            },
-            {
-              "date": "2026-12-28",
-              "value": 48
-            }
-          ]
-        },
-        {
-          "key": "sanctions",
-          "label": "Sanciones / OFAC",
-          "query": "venezuela (sanction OR sanción OR ofac OR chevron)",
-          "series": [
-            {
-              "date": "2026-09-30",
-              "value": 16
-            },
-            {
-              "date": "2026-10-01",
-              "value": 32
-            },
-            {
-              "date": "2026-10-02",
-              "value": 6
-            },
-            {
-              "date": "2026-10-06",
-              "value": 0
-            },
-            {
-              "date": "2026-10-08",
-              "value": 0
-            },
-            {
-              "date": "2026-10-10",
-              "value": 1
-            },
-            {
-              "date": "2026-10-15",
-              "value": 15
-            },
-            {
-              "date": "2026-10-16",
-              "value": 17
-            },
-            {
-              "date": "2026-10-17",
-              "value": 4
-            },
-            {
-              "date": "2026-10-18",
-              "value": 4
-            },
-            {
-              "date": "2026-10-19",
-              "value": 16
-            },
-            {
-              "date": "2026-10-20",
-              "value": 12
-            },
-            {
-              "date": "2026-10-21",
-              "value": 10
-            },
-            {
-              "date": "2026-10-22",
-              "value": 2
-            },
-            {
-              "date": "2026-10-23",
-              "value": 3
-            },
-            {
-              "date": "2026-10-24",
-              "value": 10
-            },
-            {
-              "date": "2026-10-25",
-              "value": 6
-            },
-            {
-              "date": "2026-10-26",
-              "value": 0
-            },
-            {
-              "date": "2026-10-27",
-              "value": 0
-            },
-            {
-              "date": "2026-11-03",
-              "value": 1
-            },
-            {
-              "date": "2026-11-04",
-              "value": 0
-            },
-            {
-              "date": "2026-11-05",
-              "value": 3
-            },
-            {
-              "date": "2026-11-06",
-              "value": 3
-            },
-            {
-              "date": "2026-11-07",
-              "value": 1
-            },
-            {
-              "date": "2026-11-08",
-              "value": 7
-            },
-            {
-              "date": "2026-11-09",
-              "value": 1
-            },
-            {
-              "date": "2026-11-10",
-              "value": 5
-            },
-            {
-              "date": "2026-11-11",
-              "value": 4
-            },
-            {
-              "date": "2026-11-12",
-              "value": 3
-            },
-            {
-              "date": "2026-11-13",
-              "value": 0
-            },
-            {
-              "date": "2026-11-14",
-              "value": 0
-            },
-            {
-              "date": "2026-11-15",
-              "value": 1
-            },
-            {
-              "date": "2026-11-16",
-              "value": 0
-            },
-            {
-              "date": "2026-11-18",
-              "value": 3
-            },
-            {
-              "date": "2026-11-19",
-              "value": 0
-            },
-            {
-              "date": "2026-11-20",
-              "value": 2
-            },
-            {
-              "date": "2026-11-21",
-              "value": 0
-            },
-            {
-              "date": "2026-11-22",
-              "value": 0
-            },
-            {
-              "date": "2026-11-23",
-              "value": 0
-            },
-            {
-              "date": "2026-11-24",
-              "value": 4
-            },
-            {
-              "date": "2026-11-25",
-              "value": 2
-            },
-            {
-              "date": "2026-11-26",
-              "value": 5
-            },
-            {
-              "date": "2026-11-27",
-              "value": 4
-            },
-            {
-              "date": "2026-11-28",
-              "value": 3
-            },
-            {
-              "date": "2026-11-29",
-              "value": 4
-            },
-            {
-              "date": "2026-11-30",
-              "value": 0
-            },
-            {
-              "date": "2026-12-01",
-              "value": 1
-            },
-            {
-              "date": "2026-12-02",
-              "value": 1
-            },
-            {
-              "date": "2026-12-03",
-              "value": 0
-            },
-            {
-              "date": "2026-12-04",
-              "value": 1
-            },
-            {
-              "date": "2026-12-05",
-              "value": 0
-            },
-            {
-              "date": "2026-12-06",
-              "value": 1
-            },
-            {
-              "date": "2026-12-07",
-              "value": 0
-            },
-            {
-              "date": "2026-12-08",
-              "value": 0
-            },
-            {
-              "date": "2026-12-09",
-              "value": 1
-            },
-            {
-              "date": "2026-12-10",
-              "value": 0
-            },
-            {
-              "date": "2026-12-12",
-              "value": 2
-            },
-            {
-              "date": "2026-12-13",
-              "value": 0
-            },
-            {
-              "date": "2026-12-14",
-              "value": 1
-            },
-            {
-              "date": "2026-12-15",
-              "value": 0
-            },
-            {
-              "date": "2026-12-16",
-              "value": 3
-            },
-            {
-              "date": "2026-12-17",
-              "value": 0
-            },
-            {
-              "date": "2026-12-19",
-              "value": 1
-            },
-            {
-              "date": "2026-12-20",
-              "value": 0
-            },
-            {
-              "date": "2026-12-21",
-              "value": 3
-            },
-            {
-              "date": "2026-12-22",
-              "value": 4
-            },
-            {
-              "date": "2026-12-23",
-              "value": 0
-            },
-            {
-              "date": "2026-12-24",
-              "value": 0
-            },
-            {
-              "date": "2026-12-25",
-              "value": 0
-            },
-            {
-              "date": "2026-12-26",
-              "value": 0
-            },
-            {
-              "date": "2026-12-27",
-              "value": 6
-            },
-            {
-              "date": "2026-12-28",
-              "value": 3
-            }
-          ]
-        }
-      ],
+      "queries": [],
       "errors": [
         "venezuela: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela&mode=timelinevolraw&format=json&timespan=90d",
-        "maduro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+maduro&mode=timelinevolraw&format=json&timespan=90d"
+        "maduro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+maduro&mode=timelinevolraw&format=json&timespan=90d",
+        "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d",
+        "sanctions: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28sanction+OR+sanci%C3%B3n+OR+ofac+OR+chevron%29&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 68711
+      "_ms": 50682
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-28T18:10:41+00:00",
+      "fetchedAt": "2026-12-29T00:26:11+00:00",
       "asOf": null,
       "total": 92,
       "categories": {
@@ -815,13 +226,13 @@
         "Militares": 8,
         "Adolescentes": 0
       },
-      "_ms": 614
+      "_ms": 687
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-28T18:10:42.210Z",
+      "fetchedAt": "2026-12-29T00:26:12.851Z",
       "sources": {
         "polymarket": {
           "ok": true,
@@ -850,10 +261,10 @@
           "id": "mf-l52E9LtA06",
           "title": "Will Trump or his family benefit financially from US control of Venezuela by end of year?",
           "source": "Manifold",
-          "prob": 22.258437050888485,
+          "prob": 20.180406991120517,
           "liquidityUsd": 1000,
-          "volumeUsd": 5567.927718843487,
-          "traders": 44,
+          "volumeUsd": 5687.927718843487,
+          "traders": 45,
           "url": "https://manifold.markets/robert/will-trump-or-his-family-benefit-fi",
           "slug": "will-trump-or-his-family-benefit-fi",
           "category": null,
@@ -902,9 +313,9 @@
           "id": "mf-ttdOSsIt0g",
           "title": "Will Venezuela enter a new hot war with anyone by the end of 2026?",
           "source": "Manifold",
-          "prob": 2.1148412497557856,
+          "prob": 2.182485206445681,
           "liquidityUsd": 1000,
-          "volumeUsd": 22725.66257906433,
+          "volumeUsd": 22834.27785188793,
           "traders": 76,
           "url": "https://manifold.markets/Panfilo/will-venezuela-enter-a-new-hot-war",
           "slug": "will-venezuela-enter-a-new-hot-war",
@@ -1136,10 +547,10 @@
           "id": "mf-OluRnIILtd",
           "title": "Will former Venezuelan president Nicolaus Maduro come back to power in 2026",
           "source": "Manifold",
-          "prob": 11.239081414120355,
+          "prob": 8.521479591549072,
           "liquidityUsd": 100,
-          "volumeUsd": 11230.253521542572,
-          "traders": 57,
+          "volumeUsd": 11342.801498535762,
+          "traders": 58,
           "url": "https://manifold.markets/100Anonymous/will-former-venezuelan-president-ni",
           "slug": "will-former-venezuelan-president-ni",
           "category": null,
@@ -1198,7 +609,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 867
+      "_ms": 957
     }
   }
 }
