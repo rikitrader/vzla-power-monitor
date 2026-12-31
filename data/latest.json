@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-31T00:20:26+00:00",
+  "snapshotAt": "2026-12-31T06:13:59+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,7 +196,7 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 3630
+      "_ms": 3870
     },
     "gdelt": {
       "ok": false,
@@ -210,13 +210,13 @@
         "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d",
         "sanctions: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28sanction+OR+sanci%C3%B3n+OR+ofac+OR+chevron%29&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 51959
+      "_ms": 46617
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-31T00:21:22+00:00",
+      "fetchedAt": "2026-12-31T06:14:50+00:00",
       "asOf": null,
       "total": 92,
       "categories": {
@@ -226,13 +226,13 @@
         "Militares": 8,
         "Adolescentes": 0
       },
-      "_ms": 425
+      "_ms": 534
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-31T00:21:23.287Z",
+      "fetchedAt": "2026-12-31T06:14:50.520Z",
       "sources": {
         "polymarket": {
           "ok": true,
@@ -573,10 +573,10 @@
           "id": "mf-qECy0N56RZ",
           "title": "End of 2026, will Tumbles think it was good Trump unilaterally removed Maduro?",
           "source": "Manifold",
-          "prob": 27.999999999999996,
+          "prob": 26.173313240243,
           "liquidityUsd": 100,
-          "volumeUsd": 1302.8677862469194,
-          "traders": 31,
+          "volumeUsd": 1307.8677862469194,
+          "traders": 32,
           "url": "https://manifold.markets/Tumbles/at-the-end-of-2026-will-tumbles-thi",
           "slug": "at-the-end-of-2026-will-tumbles-thi",
           "category": null,
@@ -596,7 +596,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 469
+      "_ms": 535
     }
   }
 }
