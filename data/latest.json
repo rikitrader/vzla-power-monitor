@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2026-12-30T18:09:21+00:00",
+  "snapshotAt": "2026-12-31T00:20:26+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,7 +196,7 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 5563
+      "_ms": 3630
     },
     "gdelt": {
       "ok": false,
@@ -210,13 +210,13 @@
         "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d",
         "sanctions: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28sanction+OR+sanci%C3%B3n+OR+ofac+OR+chevron%29&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 54794
+      "_ms": 51959
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2026-12-30T18:10:22+00:00",
+      "fetchedAt": "2026-12-31T00:21:22+00:00",
       "asOf": null,
       "total": 92,
       "categories": {
@@ -226,13 +226,13 @@
         "Militares": 8,
         "Adolescentes": 0
       },
-      "_ms": 646
+      "_ms": 425
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2026-12-30T18:10:22.775Z",
+      "fetchedAt": "2026-12-31T00:21:23.287Z",
       "sources": {
         "polymarket": {
           "ok": true,
@@ -240,7 +240,7 @@
         },
         "manifold": {
           "ok": true,
-          "count": 28
+          "count": 27
         }
       },
       "markets": [
@@ -427,19 +427,6 @@
           "resolutionDate": "2100-02-28T19:51:00.000Z"
         },
         {
-          "id": "mf-NdhUhU8OPO",
-          "title": "Maduro out of custody by EOY 2026?",
-          "source": "Manifold",
-          "prob": 1.0000000000000004,
-          "liquidityUsd": 140,
-          "volumeUsd": 2346.5223708227854,
-          "traders": 23,
-          "url": "https://manifold.markets/Jack1/maduro-out-of-custody-by-eoy-2026",
-          "slug": "maduro-out-of-custody-by-eoy-2026",
-          "category": null,
-          "resolutionDate": "2026-12-30T19:23:00.000Z"
-        },
-        {
           "id": "mf-nR0AhUQELQ",
           "title": "Will Maduro escape prosecution through a deal with the US government?",
           "source": "Manifold",
@@ -547,9 +534,9 @@
           "id": "mf-OluRnIILtd",
           "title": "Will former Venezuelan president Nicolaus Maduro come back to power in 2026",
           "source": "Manifold",
-          "prob": 4.000000000000005,
+          "prob": 3.0000000000000018,
           "liquidityUsd": 100,
-          "volumeUsd": 11506.73987586284,
+          "volumeUsd": 11585.506795211271,
           "traders": 58,
           "url": "https://manifold.markets/100Anonymous/will-former-venezuelan-president-ni",
           "slug": "will-former-venezuelan-president-ni",
@@ -609,7 +596,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 762
+      "_ms": 469
     }
   }
 }
