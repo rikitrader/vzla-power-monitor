@@ -1,5 +1,5 @@
 {
-  "snapshotAt": "2027-01-01T06:14:32+00:00",
+  "snapshotAt": "2027-01-01T12:11:19+00:00",
   "schemaVersion": 1,
   "sources": {
     "vdem": {
@@ -196,27 +196,326 @@
         "deliberative: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/deliberative-democracy-index.csv?country=Venezuela&v=1",
         "egalitarian: 404 Client Error: Not Found for url: https://ourworldindata.org/grapher/egalitarian-democracy-index.csv?country=Venezuela&v=1"
       ],
-      "_ms": 2910
+      "_ms": 3106
     },
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "source": "GDELT 2.0 DOC API",
       "url": "https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/",
       "timespan": "90d",
-      "queries": [],
+      "queries": [
+        {
+          "key": "protests",
+          "label": "Protestas",
+          "query": "venezuela (protest OR protesta OR manifestación)",
+          "series": [
+            {
+              "date": "2026-10-06",
+              "value": 0
+            },
+            {
+              "date": "2026-10-08",
+              "value": 0
+            },
+            {
+              "date": "2026-10-10",
+              "value": 0
+            },
+            {
+              "date": "2026-10-15",
+              "value": 16
+            },
+            {
+              "date": "2026-10-16",
+              "value": 20
+            },
+            {
+              "date": "2026-10-17",
+              "value": 15
+            },
+            {
+              "date": "2026-10-18",
+              "value": 3
+            },
+            {
+              "date": "2026-10-19",
+              "value": 20
+            },
+            {
+              "date": "2026-10-20",
+              "value": 23
+            },
+            {
+              "date": "2026-10-21",
+              "value": 17
+            },
+            {
+              "date": "2026-10-22",
+              "value": 26
+            },
+            {
+              "date": "2026-10-23",
+              "value": 31
+            },
+            {
+              "date": "2026-10-24",
+              "value": 5
+            },
+            {
+              "date": "2026-10-25",
+              "value": 38
+            },
+            {
+              "date": "2026-10-26",
+              "value": 1
+            },
+            {
+              "date": "2026-10-27",
+              "value": 0
+            },
+            {
+              "date": "2026-11-03",
+              "value": 0
+            },
+            {
+              "date": "2026-11-04",
+              "value": 0
+            },
+            {
+              "date": "2026-11-05",
+              "value": 2
+            },
+            {
+              "date": "2026-11-06",
+              "value": 7
+            },
+            {
+              "date": "2026-11-07",
+              "value": 5
+            },
+            {
+              "date": "2026-11-08",
+              "value": 3
+            },
+            {
+              "date": "2026-11-09",
+              "value": 4
+            },
+            {
+              "date": "2026-11-10",
+              "value": 1
+            },
+            {
+              "date": "2026-11-11",
+              "value": 6
+            },
+            {
+              "date": "2026-11-12",
+              "value": 5
+            },
+            {
+              "date": "2026-11-13",
+              "value": 0
+            },
+            {
+              "date": "2026-11-14",
+              "value": 1
+            },
+            {
+              "date": "2026-11-15",
+              "value": 1
+            },
+            {
+              "date": "2026-11-16",
+              "value": 0
+            },
+            {
+              "date": "2026-11-18",
+              "value": 0
+            },
+            {
+              "date": "2026-11-19",
+              "value": 1
+            },
+            {
+              "date": "2026-11-20",
+              "value": 1
+            },
+            {
+              "date": "2026-11-21",
+              "value": 1
+            },
+            {
+              "date": "2026-11-22",
+              "value": 2
+            },
+            {
+              "date": "2026-11-23",
+              "value": 0
+            },
+            {
+              "date": "2026-11-24",
+              "value": 10
+            },
+            {
+              "date": "2026-11-25",
+              "value": 12
+            },
+            {
+              "date": "2026-11-26",
+              "value": 9
+            },
+            {
+              "date": "2026-11-27",
+              "value": 4
+            },
+            {
+              "date": "2026-11-28",
+              "value": 7
+            },
+            {
+              "date": "2026-11-29",
+              "value": 8
+            },
+            {
+              "date": "2026-11-30",
+              "value": 13
+            },
+            {
+              "date": "2026-12-01",
+              "value": 1
+            },
+            {
+              "date": "2026-12-02",
+              "value": 4
+            },
+            {
+              "date": "2026-12-03",
+              "value": 1
+            },
+            {
+              "date": "2026-12-04",
+              "value": 1
+            },
+            {
+              "date": "2026-12-05",
+              "value": 1
+            },
+            {
+              "date": "2026-12-06",
+              "value": 0
+            },
+            {
+              "date": "2026-12-07",
+              "value": 0
+            },
+            {
+              "date": "2026-12-08",
+              "value": 2
+            },
+            {
+              "date": "2026-12-09",
+              "value": 0
+            },
+            {
+              "date": "2026-12-10",
+              "value": 0
+            },
+            {
+              "date": "2026-12-12",
+              "value": 0
+            },
+            {
+              "date": "2026-12-13",
+              "value": 0
+            },
+            {
+              "date": "2026-12-14",
+              "value": 0
+            },
+            {
+              "date": "2026-12-15",
+              "value": 0
+            },
+            {
+              "date": "2026-12-16",
+              "value": 4
+            },
+            {
+              "date": "2026-12-17",
+              "value": 1
+            },
+            {
+              "date": "2026-12-19",
+              "value": 0
+            },
+            {
+              "date": "2026-12-20",
+              "value": 0
+            },
+            {
+              "date": "2026-12-21",
+              "value": 8
+            },
+            {
+              "date": "2026-12-22",
+              "value": 8
+            },
+            {
+              "date": "2026-12-23",
+              "value": 0
+            },
+            {
+              "date": "2026-12-24",
+              "value": 0
+            },
+            {
+              "date": "2026-12-25",
+              "value": 1
+            },
+            {
+              "date": "2026-12-26",
+              "value": 0
+            },
+            {
+              "date": "2026-12-27",
+              "value": 10
+            },
+            {
+              "date": "2026-12-28",
+              "value": 104
+            },
+            {
+              "date": "2026-12-29",
+              "value": 341
+            },
+            {
+              "date": "2026-12-30",
+              "value": 113
+            },
+            {
+              "date": "2026-12-31",
+              "value": 114
+            },
+            {
+              "date": "2027-01-01",
+              "value": 77
+            }
+          ]
+        }
+      ],
       "errors": [
         "venezuela: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela&mode=timelinevolraw&format=json&timespan=90d",
-        "maduro: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+maduro&mode=timelinevolraw&format=json&timespan=90d",
-        "protests: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28protest+OR+protesta+OR+manifestaci%C3%B3n%29&mode=timelinevolraw&format=json&timespan=90d",
+        "maduro: HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=25)",
         "sanctions: 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=venezuela+%28sanction+OR+sanci%C3%B3n+OR+ofac+OR+chevron%29&mode=timelinevolraw&format=json&timespan=90d"
       ],
-      "_ms": 52426
+      "_ms": 77613
     },
     "foroPenal": {
       "ok": true,
       "source": "Foro Penal",
       "url": "https://foropenal.com/",
-      "fetchedAt": "2027-01-01T06:15:28+00:00",
+      "fetchedAt": "2027-01-01T12:12:40+00:00",
       "asOf": null,
       "total": 92,
       "categories": {
@@ -226,13 +525,13 @@
         "Militares": 8,
         "Adolescentes": 0
       },
-      "_ms": 429
+      "_ms": 589
     },
     "predictionMarkets": {
       "ok": true,
       "source": "Polymarket Gamma + Manifold Markets",
       "url": "https://tuvzla.com/api/markets",
-      "fetchedAt": "2027-01-01T06:15:28.434Z",
+      "fetchedAt": "2027-01-01T12:12:41.230Z",
       "sources": {
         "polymarket": {
           "ok": true,
@@ -466,7 +765,7 @@
           "resolutionDate": "2030-01-30T23:59:00.000Z"
         }
       ],
-      "_ms": 380
+      "_ms": 378
     }
   }
 }
